@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>sun</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color:white;
+      margin: 0;
+      display:flex;
+      flex-direction: column;
+
+    }
+
+    .container {
+      width: 500px;
+      height: 500px;
+      background-color:orange;
+      display:flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .child1 {
+      width: 135px;
+      height:135px;
+      background-color:yellow;
+      border-radius: 50%;
+      animation-duration: 3s;
+      animation-name: shadow;
+      animation-iteration-count: infinite;
+      animation-delay: 2s;
+    }
+    .child2 {
+      width: 150px;
+      height:150px;
+      background-color:orangered;
+      border-radius: 50%;
+      animation-duration: 3s;
+      animation-iteration-count: infinite;
+      box-shadow: h-offset v-offset blur-radius spread radius color inset;
+
+    }
+    .btn {
+      padding: 10px 20px;
+      background: dodgerblue;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+    @keyframes shadow {
+      from {
+        height:150px;
+        width:150px;
+    
+      }
+      to {
+        height:170px;
+        width:170px;
+    
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="child1">
+        <div class="child2"></div>
+    </div>
+  </div>
+  <a href="./text.html" class="btn">Task3</a>
+</body>
+</html>
+
